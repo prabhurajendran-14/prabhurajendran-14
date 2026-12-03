@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="Prabhu Rajendran — Data Scientist">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"><animate attributeName="stop-color" values="#7c3aed;#06b6d4;#7c3aed" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#06b6d4"><animate attributeName="stop-color" values="#06b6d4;#7c3aed;#06b6d4" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#21262d" stroke-width="1"/></pattern>
+    <clipPath id="r"><rect width="960" height="240" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="960" height="240" fill="url(#bg)"/>
+    <rect x="560" width="400" height="240" fill="url(#grid)" opacity=".7"/>
+    <!-- stylised time series -->
+    <polyline fill="none" stroke="url(#acc)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+      points="580,190 610,176 640,182 670,150 700,158 730,120 760,132 790,96 820,104 850,72 880,84 910,52 940,60"
+      stroke-dasharray="520" stroke-dashoffset="520">
+      <animate attributeName="stroke-dashoffset" from="520" to="0" dur="2.4s" fill="freeze"/>
+    </polyline>
+    <polyline fill="none" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="4 6" opacity=".6"
+      points="580,200 640,192 700,170 760,146 820,118 880,96 940,74"/>
+    <g fill="url(#acc)">
+      <circle cx="730" cy="120" r="4"/><circle cx="850" cy="72" r="4"/><circle cx="940" cy="60" r="5">
+        <animate attributeName="r" values="5;8;5" dur="2s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+  <rect x="48" y="62" width="6" height="96" rx="3" fill="url(#acc)"/>
+  <text x="72" y="98" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#e6edf3">Prabhu Rajendran</text>
+  <text x="72" y="132" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="url(#acc)">Data Scientist · ML · NLP · Forecasting · Optimisation</text>
+  <text x="72" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#8b949e">MSc Data Science, Lancaster University · Leeds, UK</text>
+</svg>
