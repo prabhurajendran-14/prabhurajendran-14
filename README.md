@@ -53,7 +53,15 @@ I turn messy real-world data into models people can trust and decisions they can
       <sub>−56% power ramping for −3.4% hydrogen · −32% electricity cost per kg (synthetic scenario)</sub>
     </td>
     <td width="50%" valign="top">
-      <!-- UNIVERSITY PROJECT 1 -->
+      <h4><a href="https://github.com/prabhurajendran-14/bbc-news-nlp">📰 BBC News NLP</a></h4>
+      Splits 2,225 BBC articles into fine-grained subcategories with BERTopic, identifies people in the news and their jobs from context, and extracts April events, each with measured accuracy.
+      <br><br>
+      <img alt="BERTopic" src="https://img.shields.io/badge/-BERTopic-6f42c1?style=flat-square">
+      <img alt="spaCy" src="https://img.shields.io/badge/-spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white">
+      <img alt="NLP" src="https://img.shields.io/badge/-NLP-FF6F00?style=flat-square">
+      <img alt="CI" src="https://img.shields.io/badge/-CI%20tested-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+      <br><br>
+      <sub>90% subcategory accuracy · 88% job accuracy on manual spot-checks</sub>
     </td>
   </tr>
   <tr>
