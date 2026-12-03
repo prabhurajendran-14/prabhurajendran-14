@@ -66,13 +66,29 @@ I turn messy real-world data into models people can trust and decisions they can
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <!-- UNIVERSITY PROJECT 2 -->
+      <h4><a href="https://github.com/prabhurajendran-14/cyberbullying-detection">🛡️ Cyberbullying Detection</a></h4>
+      MSc dissertation: classifies tweets into six types of cyberbullying (age, ethnicity, gender, religion, other, none) with a CNN, a BiLSTM and TF-IDF models, evaluated on a clean held-out test set.
+      <br><br>
+      <img alt="TensorFlow" src="https://img.shields.io/badge/-Keras%20%2F%20TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
+      <img alt="scikit-learn" src="https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+      <img alt="NLP" src="https://img.shields.io/badge/-NLP-FF6F00?style=flat-square">
+      <br><br>
+      <sub>Best macro F1 0.853 on 6,431 unseen tweets · F1 &gt; 0.95 on age, ethnicity and religion</sub>
     </td>
     <td width="50%" valign="top">
-      <!-- UNIVERSITY PROJECT 3 -->
+      <h4><a href="https://github.com/prabhurajendran-14/decision-tree-from-scratch">🌳 Decision Tree from Scratch</a></h4>
+      A CART decision tree in plain NumPy (Gini/entropy, depth and leaf limits), benchmarked against scikit-learn over 840 paired runs on Iris and Glass.
+      <br><br>
+      <img alt="NumPy" src="https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+      <img alt="pytest" src="https://img.shields.io/badge/-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
+      <img alt="CI" src="https://img.shields.io/badge/-CI%20tested-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+      <br><br>
+      <sub>Matches scikit-learn's root split exactly · same accuracy on Glass</sub>
     </td>
   </tr>
 </table>
+
+**Also:** [🌦️ Basel climate clustering](https://github.com/prabhurajendran-14/basel-climate-data-mining): k-means, Gaussian mixture and DBSCAN on ten years of daily weather, plus classifying video objects from bounding boxes.
 
 ---
 
